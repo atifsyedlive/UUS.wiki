@@ -1,8 +1,8 @@
-Welcome to the Inpage to Unicode & Unicode to Inpage Converter wiki!
+# Welcome to the Inpage to Unicode & Unicode to Inpage Converter wiki!
 
 This is a powerful and user-friendly application designed to facilitate seamless conversion between Inpage and Unicode text formats. With the ability to convert both ways, it serves as an essential tool for individuals and organizations dealing with multilingual content, particularly in contexts where the Inpage format is prevalent.
 
-Key Features:
+## Key Features:
 **Effortless Conversion:** Users can effortlessly convert text between Inpage and Unicode formats without any hassle. The application ensures that the integrity of the original text is preserved during the conversion process.
 
 **User-Friendly Interface:** The application boasts an intuitive and user-friendly interface, making it accessible to users with varying levels of technical proficiency. The straightforward design ensures a smooth and convenient experience for all users.
